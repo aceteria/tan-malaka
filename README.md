@@ -30,6 +30,15 @@ python -m http.server 8000
 
 lalu buka `http://localhost:8000/Tan-Malaka.html`.
 
+## Penyusun
+
+- Julius Wijaya
+- Naomi Bagdjana
+- Matthew Lawrence
+- Davyn Santoso
+
+Kelas XI-7.
+
 ## Interaksi
 
 - Klik halaman: membaca penuh satu kolom (foto tetap bisa diklik di dalamnya).
